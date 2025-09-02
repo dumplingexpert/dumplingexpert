@@ -1,4 +1,6 @@
 ## Hi there 👋
+- 📫 How to reach me: zixin828@gmail.com
+- 😄 Pronouns: she/her
 
 <!--
 **dumplingexpert/dumplingexpert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
