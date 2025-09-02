@@ -1,5 +1,5 @@
 ## Hi there 👋
-- 📫 How to reach me: zixin828@gmail.com
+- 📫 Discord: dumplingexpert
 - 😄 Pronouns: she/her
 
 <!--
